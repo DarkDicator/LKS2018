@@ -17,3 +17,4 @@ C:\Users\ASUS\Documents\C# Windows forms\LKS1\LKS1\obj\Debug\LKS1.Form_Manage_Em
 C:\Users\ASUS\Documents\C# Windows forms\LKS1\LKS1\obj\Debug\LKS1.Form_Manage_Menu.resources
 C:\Users\ASUS\Documents\C# Windows forms\LKS1\LKS1\obj\Debug\LKS1.Form_Manage_Member.resources
 C:\Users\ASUS\Documents\C# Windows forms\LKS1\LKS1\obj\Debug\LKS1.Change_Password.resources
+C:\Users\ASUS\Documents\C# Windows forms\LKS1\LKS1\obj\Debug\LKS1.Form_Order.resources

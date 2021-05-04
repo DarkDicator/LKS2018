@@ -48,5 +48,12 @@ namespace LKS1
 
             Namelabel.Text = "Welcome " + Name;
         }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Form_Order FO = new Form_Order();
+            FO.Show();
+        }
     }
 }
